@@ -7,7 +7,6 @@ using clinical and demographic data. The study focuses on identifying the most
 relevant risk factors and evaluating their predictive power through classification
 techniques.
 
-**Potential application**: Cardiovascular diseases are among the leading causes of death worldwide, which makes early and reliable prediction a highly relevant challenge in healthcare.The potential application of this analysis lies in supporting healthcare profession-
-als with tools for early diagnosis and risk assessment, ultimately contributing to improved patient outcomes.
+**Potential application**: Cardiovascular diseases are among the leading causes of death worldwide, which makes early and reliable prediction a highly relevant challenge in healthcare.The potential application of this analysis lies in supporting healthcare professionals with tools for early diagnosis and risk assessment, ultimately contributing to improved patient outcomes.
 
 **Theoretical topics**: Classification (Logistic regression, LDA, QDA, Naive Bayes, KNN)
